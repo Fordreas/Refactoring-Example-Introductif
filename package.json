@@ -1,0 +1,20 @@
+{
+  "name": "refactoring-example-introductif",
+  "version": "1.0.0",
+  "description": "Ce depot a pour but de me servir de support dans le réalisation de l'example introdutif du livre Refactoring par Martin Fowler",
+  "main": "example.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fordreas/Refactoring-Example-Introductif.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Fordreas/Refactoring-Example-Introductif/issues"
+  },
+  "homepage": "https://github.com/Fordreas/Refactoring-Example-Introductif#readme"
+}
